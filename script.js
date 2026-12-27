@@ -1,6 +1,6 @@
 // Add your WhatsApp number in international format, without +, spaces or dashes.
 // Example format only: 923001234567
-const FONO_WHATSAPP_NUMBER = "ADD_YOUR_WHATSAPP_NUMBER";
+const FONO_WHATSAPP_NUMBER = "923117329923";
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -20,7 +20,7 @@ nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
 document.getElementById("quoteForm").addEventListener("submit", event => {
   event.preventDefault();
   if (!/^[0-9]{10,15}$/.test(FONO_WHATSAPP_NUMBER)) {
-    alert("Before using the enquiry form, add your business WhatsApp number in script.js. Use country code and digits only, for example 923001234567.");
+    alert("WhatsApp contact is not configured correctly. Please contact Fono Energy by email.");
     return;
   }
   const data = new FormData(event.currentTarget);
