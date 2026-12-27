@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" role="img" aria-labelledby="title desc">
+<title id="title">Fono Energy Group of Companies</title>
+<desc id="desc">Green solar-inspired F symbol and Fono Energy wordmark.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d2ff83"/><stop offset="1" stop-color="#55c92d"/></linearGradient></defs>
+<g transform="translate(8 8)">
+  <circle cx="66" cy="66" r="56" fill="none" stroke="#a7ef55" stroke-width="5" stroke-dasharray="235 120" transform="rotate(-40 66 66)"/>
+  <path d="M35 107 50 31h82l-8 25H72l-4 17h43l-7 24H63l-6 29H29z" fill="url(#g)"/>
+  <path d="M91 99 133 47h-24l-21 25H67l-8 26h32z" fill="#e9ffe0" opacity=".95"/>
+  <path d="M15 112c18 0 27-9 31-25-20 2-30 10-31 25z" fill="#5bcf35"/>
+  <path d="M57 12 64 0l7 12" fill="none" stroke="#b9f66d" stroke-width="4" stroke-linecap="round"/>
+</g>
+<text x="174" y="76" font-family="Arial,Helvetica,sans-serif" font-size="57" font-weight="800" letter-spacing="1" fill="#f4f7f3">FONO <tspan fill="#8fe34a">ENERGY</tspan></text>
+<text x="178" y="119" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="7" fill="#d0d9d1">GROUP OF COMPANIES</text>
+</svg>
